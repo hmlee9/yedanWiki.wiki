@@ -6,6 +6,7 @@ GET /hospitalized/num
 {number: '12345'}
 ~~~~
 
+
 ### 住院床位列表
 GET /hospitalized/beds?deptId=1&num=12345&name=ljf&status&page=1
 
@@ -48,6 +49,7 @@ page: 页数
      ]
 ~~~~
 
+
 ### 住院登记
 POST /hospitalized
 
@@ -76,6 +78,7 @@ request
 
 ~~~~
 
+
 ### 住院病人列表
 
 GET /hospitalized/patients?deptId=1
@@ -93,6 +96,7 @@ GET /hospitalized/patients?deptId=1
 ]
     
 ~~~~
+
 
 ### 住院详情
 
@@ -139,6 +143,7 @@ id为住院记录id
 }
 ~~~~
 
+
 ### 缴纳住院押金
 
 POST /hospitalized/{id}/deposit
@@ -148,6 +153,7 @@ id为住院记录id
 ~~~~
 { amount: 10000}
 ~~~~
+
 
 ### 住院押金缴纳历史
 
@@ -164,6 +170,7 @@ id为住院记录id
     }
 ]
 ~~~~
+
 
 ### 添加医嘱
 
@@ -185,6 +192,7 @@ id为住院记录id
 }
 ~~~~ 
 
+
 ### 项目使用方法列表
 
 GET /directions
@@ -199,6 +207,7 @@ GET /directions
        {id: 6, name: '肌肉注射'}
 ]
 ~~~~
+
 
 ### 项目使用频率列表
 
@@ -216,6 +225,7 @@ GET /frequencies
 ]
 ~~~~
 
+
 ### 缴纳住院押金
 
 POST /hospitalized/deposit
@@ -223,6 +233,7 @@ POST /hospitalized/deposit
 ~~~~
 { amount: 10000}
 ~~~~ 
+
 
 ### 科室列表
 
@@ -259,6 +270,7 @@ GET /docs?deptId=1
 ]
 ~~~~
 
+
 ### 通过query查询医生列表
 
 GET /docs?query=cjq
@@ -284,6 +296,7 @@ query针对医生的名字，可以是名字拼音首字母，也可以是汉字
 ]
 ~~~~
 
+
 ### 单个医生
 
 GET /doc?serial=1234
@@ -297,6 +310,7 @@ GET /doc?serial=1234
         serial: '1234'
  }
 ~~~~
+
 
 #### 搜索收费项目
 
@@ -615,4 +629,18 @@ POST的是相对应药品新增加的数量
      {id: 1, quantity: 200} ,
      {id: 2, quantity: 100}    
 ]
+~~~~
+
+### 当天划价列表
+
+GET /pricing
+
+~~~~
+[
+      {id: 1, patient: '老李', visitType: 1},
+      {id: 2, patient: '老王', visitType: 2},
+      {id: 3, patient: '老吴', visitType: 1},
+      {id: 4, patient: '小刚', visitType: 1},
+      {id: 5, patient: '小梅', visitType: 2}
+ ]
 ~~~~
