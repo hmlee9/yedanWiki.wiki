@@ -151,7 +151,7 @@ id为住院记录id
 
 ### 住院押金缴纳历史
 
-GET /hospitalized/{id}/deposit
+GET /hospitalized/{id}/deposits
 
 id为住院记录id
 
