@@ -458,7 +458,7 @@ GET /pricing/{id}
 
 ### 当天划价列表
 
-GET /pricing
+GET /pricings
 
 ~~~~
 [
