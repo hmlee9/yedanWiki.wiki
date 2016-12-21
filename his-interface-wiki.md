@@ -470,7 +470,7 @@ GET /pricings
  ]
 ~~~~
 
-### 今日药品出库记录
+### 今日药品出库记录(建议用户去admin查）
 
 GET /medicine/out?type=1&page=1
 
@@ -502,7 +502,7 @@ list: [
 }
 ~~~~
 
-### 药品列表
+### 药品列表(建议用户去admin查)
 
 GET /medicine?type=1&page=1
 
@@ -544,7 +544,7 @@ POST的是相对应药品新增加的数量
 ~~~~
 
 
-### 今日材料出库记录
+### 今日材料出库记录（建议用户去 admin查)
 
 GET /material/out?type=1&page=1
 
@@ -576,43 +576,4 @@ list: [
 }
 ~~~~
 
-### 药品列表
 
-GET /medicine?type=1&page=1
-
-type: 0 自费药；1 甲类；2 乙类；9 基本药物
-
-每页30条记录
-
-这个列表应从新农合的药品目录下载[BI002]
-
-~~~~
-{
-     count: 1000,
-     list: [
-               {
-                   id: 1,
-                    programName: '注射用头孢呋辛钠',
-                    productName: '悦康',
-                    dosage: '粉针剂',
-                    spec: '1.25g',
-                    unit: '支,
-                    vendor: '广州白云山药业集团'
-                    stock: 100 //存量
-               }
-       ]
-}
-~~~~
-
-### 药品进库
-
-POST /medicine/in
-
-POST的是相对应药品新增加的数量
-
-~~~~
-[
-     {id: 1, quantity: 200} ,
-     {id: 2, quantity: 100}    
-]
-~~~~
