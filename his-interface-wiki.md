@@ -391,12 +391,12 @@ POST /pricing
         },
       },
       doctor: { //必填serial和name中一项
-        serial: 1234,
+        serial: '1234',
         name: '陈医生'
       },
      programs: [
-           {id: 1, quantity: 1},
-           {id: 2, quantity: 1}
+           {id: 1, category: "药品", quantity: 1},
+           {id: 2, category: "药品", quantity: 1}
      ]
 }
 ~~~~
@@ -412,7 +412,7 @@ GET /pricing/{id}
       patient: {
         region: '海口市',
         insuranceType: '社保', 
-        identity: '1234567',
+        insuranceId: '1234567',
         name: '老王',
         sex: '男', 
         age: {
@@ -422,7 +422,7 @@ GET /pricing/{id}
         },
       },
       doctor: {
-        serial: 1234,
+        serial: '1234',
         name: '陈医生',
         dept: '外科'
       },
@@ -452,7 +452,7 @@ GET /pricing/{id}
       ],
       total: 50.50,
       reimburse: 30.50, //农合或者社保报销的金额
-      toPaid: 20 //total - reimburse
+      toPay: 20 //total - reimburse
     }
 ~~~~
 
