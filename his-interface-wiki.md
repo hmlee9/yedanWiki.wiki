@@ -122,6 +122,7 @@ id为住院记录id
       toPaid: 9000, //total - reimburse
       deposit: 10000, //押金总额
       balance: 1000 //押金余额,
+      days: 3,
       instructions: [
          {
              programName: '注射用头孢呋辛钠',
