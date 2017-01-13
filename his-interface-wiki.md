@@ -173,11 +173,7 @@ POST /hospitalized/{id}/instructions
 id为住院记录id
 ~~~~
 {
-          programName: '注射用头孢呋辛钠',
-          dosage: '粉针剂',
-          spec: '1.25g',
-          unit: '支',
-          price: '18.50',
+          id: 1,
           quantity: 5,
           direction: 1, //用法id
           frequency: 1, //使用频率id
@@ -396,8 +392,8 @@ POST /pricing
         name: '陈医生'
       },
      programs: [
-           {id: 1, category: "药品", quantity: 1},
-           {id: 2, category: "药品", quantity: 1}
+           {id: 1, quantity: 1},
+           {id: 2, quantity: 1}
      ]
 }
 ~~~~
