@@ -172,14 +172,16 @@ POST /hospitalized/{id}/instructions
 
 id为住院记录id
 ~~~~
-{
-          id: 1,
+[
+    {
+          programId: 1,
           quantity: 5,
           direction: 1, //用法id
           frequency: 1, //使用频率id
           amount: '2.5g' //每次用量,
           type: 1 // 1 临时医嘱（24小时内失效，即这条医嘱会在24小时候自动从后台删去）；2 长期医嘱（由护士手动来删除）
-}
+    }
+]
 ~~~~ 
 
 ### 项目使用方法列表
