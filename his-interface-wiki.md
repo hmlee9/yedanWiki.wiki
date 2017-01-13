@@ -175,6 +175,7 @@ id为住院记录id
 [
     {
           programId: 1,
+          category:"药品",
           quantity: 5,
           direction: 1, //用法id
           frequency: 1, //使用频率id
@@ -394,8 +395,8 @@ POST /pricing
         name: '陈医生'
       },
      programs: [
-           {id: 1, quantity: 1},
-           {id: 2, quantity: 1}
+           {id: 1, category:"药品", quantity: 1},
+           {id: 2, category:"药品", quantity: 1}
      ]
 }
 ~~~~
