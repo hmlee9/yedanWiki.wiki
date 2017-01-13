@@ -84,7 +84,7 @@ GET /hospitalized/patients?deptId=1
 [
   {
       id: 1, //住院记录id，会用于查找该住院记录的详情，为该病人添加医嘱。id和num可能会不一样，医院到时候会给编号形式
-      num: '12345',
+      number: '12345',
       name: '病人姓名',
       room: '101房',
       bed: '1床',
@@ -119,7 +119,7 @@ id为住院记录id
       doctor: '主治医生',
       total: 20000,
       reimburse: 11000, //农合或者社保报销的金额
-      toPaid: 9000, //total - reimburse
+      toPay: 9000, //total - reimburse
       deposit: 10000, //押金总额
       balance: 1000 //押金余额,
       days: 3,
