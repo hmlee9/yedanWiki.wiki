@@ -33,7 +33,7 @@ page: 页数
                  bed: '1床',
                  bedId: 1,
                  status: 0, //若status为0，则应该有相对应的住院信息
-                 num: '1234', //住院号
+                 number: '1234', //住院号
                  name: '病人姓名',
                  sex: '男',
                  insuranceType: '社会保险'
@@ -49,7 +49,7 @@ page: 页数
 ~~~~
 
 ### 住院登记
-POST /hospitalized
+POST /hospitalized/
 
 后台需要自动分配一个住院号以及把当天的日期作为入院日期
 ~~~~
@@ -76,7 +76,7 @@ request
 
 ~~~~
 
-### 住院病人列表
+### 住院病人列表(用病床列表接口, 设置 status=0)
 
 GET /hospitalized/patients?deptId=1
 
