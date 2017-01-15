@@ -54,7 +54,7 @@ page: 页数
                  number: '1234', //住院号
                  name: '病人姓名',
                  sex: '男',
-                ** hospitalizedId: 1, //住院记录id**
+                 hospitalizedId: 1, //住院记录id
                  insuranceType: '社会保险'
             },
             {
@@ -131,6 +131,7 @@ id为住院记录id
       },
       region: '海口市',
       tel: '18876768989',
+      address: '住址',
       date: '2016-12-12',
       room: '101房',
       bed: '1床',
