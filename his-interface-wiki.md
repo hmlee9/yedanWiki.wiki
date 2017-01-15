@@ -8,6 +8,14 @@
 }
 ~~~~
 
+### POST请求成功的返回结果
+
+~~~~
+{
+  success: 1
+}
+~~~~
+
 ### 住院号
 GET /hospitalized/num
 
