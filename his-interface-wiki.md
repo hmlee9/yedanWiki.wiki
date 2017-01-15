@@ -54,6 +54,7 @@ page: 页数
                  number: '1234', //住院号
                  name: '病人姓名',
                  sex: '男',
+                ** hospitalizedId: 1, //住院记录id**
                  insuranceType: '社会保险'
             },
             {
