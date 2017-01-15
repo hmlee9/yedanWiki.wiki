@@ -1,3 +1,13 @@
+### POST请求出错的返回结果
+
+~~~~
+{
+  success: 0,
+  errorCode: 1,
+  errorMsg: '信息不全'
+}
+~~~~
+
 ### 住院号
 GET /hospitalized/num
 
