@@ -123,6 +123,7 @@ id为住院记录id
      name: '病人姓名',
      insuranceType: '社会保险', 
      insuranceId: '1234567',
+     identity: '身份证号',
      sex: '男', 
      age: {
           years: 24,
