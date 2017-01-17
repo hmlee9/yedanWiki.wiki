@@ -71,6 +71,9 @@ page: 页数
 POST /hospitalized/
 
 后台需要自动分配一个住院号以及把当天的日期作为入院日期
+
+必填项：name, insuranceType, docId
+
 ~~~~
 request
 {
