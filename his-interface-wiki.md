@@ -72,14 +72,14 @@ POST /hospitalized/
 
 后台需要自动分配一个住院号以及把当天的日期作为入院日期
 
-必填项：name, insuranceType, docId
+必填项：name, insuranceTypeId, docId
 
 ~~~~
 request
 {
      name: '病人姓名',
      identity: '身份证号’,
-     insuranceType: 1, //社保 1；农合 2；自费 3
+     insuranceTypeId: 1, //社保 1；农合 2；自费 3
      insuranceId: '1234567', //社保卡号；农合卡号；
      sex: 1, //男 1 女 2
      age: {
@@ -91,7 +91,38 @@ request
       address: '住址',
       deptId: 1, //入院科室的id
       docId: 1, //主管医生的id
-      type: 1, //入院类型： 1 门诊；2 急诊；3 其他科室转入；4其他医院转入
+      typeId: 1, //入院类型： 1 门诊；2 急诊；3 其他科室转入；4其他医院转入
+      diagnosis: '入院诊断',
+      bedId: 1 //住院床位的id
+}
+
+~~~~
+
+### 住院详情修改
+POST /hospitalized/{id}
+
+后台需要自动分配一个住院号以及把当天的日期作为入院日期
+
+必填项：name, insuranceTypeId, docId
+
+~~~~
+request
+{
+     name: '病人姓名',
+     identity: '身份证号’,
+     insuranceTypeId: 1, //社保 1；农合 2；自费 3
+     insuranceId: '1234567', //社保卡号；农合卡号；
+     sex: 1, //男 1 女 2
+     age: {
+          years: 24,
+          months: 10,
+          days: 12
+      },
+      tel: '18876768989',
+      address: '住址',
+      deptId: 1, //入院科室的id
+      docId: 1, //主管医生的id
+      typeId: 1, //入院类型： 1 门诊；2 急诊；3 其他科室转入；4其他医院转入
       diagnosis: '入院诊断',
       bedId: 1 //住院床位的id
 }
