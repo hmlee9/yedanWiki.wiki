@@ -1,5 +1,8 @@
 ### 登录
 
+系统给用户默认密码：123456
+用户第一次登录，返回isFirst：true，前端强制用户修改密码
+
 POST /login
 
 body:
@@ -34,6 +37,21 @@ response:
 ### 登出
 
 POST /logout
+
+
+### 设置密码
+
+POST /password
+
+body:
+~~~~
+{
+   oldPwd: 'xxxx',
+   newPwd: 'xxxx'
+}
+
+如果是第一次登录时强制用户修改，则不需要oldPwd; 之后的密码修改需要验证oldPwd
+~~~~
 
 
 ### POST请求出错的返回结果
