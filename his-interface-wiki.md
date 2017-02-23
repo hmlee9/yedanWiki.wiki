@@ -20,6 +20,11 @@ POST /login
 }
 ~~~~
 
+### 登出
+
+POST /logout
+
+
 ### POST请求出错的返回结果
 
 ~~~~
