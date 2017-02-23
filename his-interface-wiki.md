@@ -2,10 +2,21 @@
 
 POST /login
 
+body:
+~~~~
+{
+   username: 'xxx',
+   password: 'xxx'
+}
+~~~~
+
+response:
+
 登录成功
 ~~~~
 {
-  success: 1
+  success: 1,
+  isFirst: true/false
 }
 ~~~~
 
