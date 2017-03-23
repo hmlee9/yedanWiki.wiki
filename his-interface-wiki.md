@@ -296,6 +296,11 @@ id为住院记录id
 ]
 ~~~~ 
 
+### 出院
+
+POST /hospitalized/{id}/out
+
+
 ### 项目使用方法列表
 
 GET /directions
