@@ -244,6 +244,7 @@ id为住院记录id
              direction: '口服', //用法
              frequency: '每天一次', //使用频率
              amount: '2.5g' //每次用量,
+             datetime: '2017-03-23 13:40',
              type: '临时医嘱' //  医嘱类型
           }
        ]
