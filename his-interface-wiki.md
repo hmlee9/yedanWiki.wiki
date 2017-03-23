@@ -92,7 +92,7 @@ num：住院号
 
 name: 病人名字拼音首字母或者汉字全称
 
-status: 病床使用状态 1 未使用；0  已使用
+status: 病床使用状态 1 未使用；0  已使用; 2 已出院
 
 page: 页数
 
@@ -299,6 +299,12 @@ id为住院记录id
 ### 出院
 
 POST /hospitalized/{id}/out
+
+出院后用户还是可以通过住院号搜到这条住院信息
+
+GET /hospitalized/beds?num=12345
+
+status改为2 已出院
 
 
 ### 项目使用方法列表
