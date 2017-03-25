@@ -490,7 +490,8 @@ GET /regions
 ]
 ~~~~
 
-### 新的划价收费
+### 新的划价收费 **（此接口暂时作废，但是后面可能医院也会有这个要求，建议如果不影响其他逻辑的情况下保留或者注释掉）**
+
 划价是指收费员根据医生的处方录入的处方信息，相对应的药品类别会反应到药库系统做出库处理。
 
 创建新的划价是后台应该根据当前收费员自动分配一个receipt编号（即 GET /receipt 的结果），和当前日期。
@@ -578,9 +579,41 @@ GET /pricing/{id}
     }
 ~~~~
 
+### 拿到某个划价的金额
+
+POST /pricings/{id}/getPrice
+
+~~~~
+
+body: (如果医生开电子处方时没有填写药品或者漏写，则收费员会根据其手写处方来输入。建议把这个数组append到电子处方的数组里面，注这个可能是空的数组）
+[
+      {programId: 1, category:"药品", quantity: 5},
+      {programId: 2, category:"药品", quantity: 5},
+      {programId: 3, category:"药品", quantity: 5}
+]
+
+
+response:
+{
+   total: 100, //总价
+   reimburse: 50, //报销价格
+   toPay: 50 //实际要支付价格
+}   
+
+~~~~
+
+### 确定某个划价
+
+POST /pricings/{id}/confirm
+
+确定划价之后（即收费员已经收到病人的钱并打印出单子让他去取药），数据库里扣除相对应药品的数量
+
+
 ### 当天划价列表
 
-GET /pricings
+GET /pricings?isDone=true
+
+isDone: 为true，则返回已经完成的划价列表，否则返回未完成的划价列表（即医生已经开处方但收费员未确认的）
 
 ~~~~
 [
