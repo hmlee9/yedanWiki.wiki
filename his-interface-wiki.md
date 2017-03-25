@@ -585,7 +585,7 @@ POST /pricings/{id}/getPrice
 
 ~~~~
 
-body: (如果医生开电子处方时没有填写药品或者漏写，则收费员会根据其手写处方来输入。建议把这个数组append到电子处方的数组里面，注这个可能是空的数组）
+body: (如果医生开电子处方时没有填写药品、漏写或者填错，则收费员会根据其手写处方来输入。后台需要把这个数组取代电子处方里面的数组）
 [
       {programId: 1, category:"药品", quantity: 5},
       {programId: 2, category:"药品", quantity: 5},
