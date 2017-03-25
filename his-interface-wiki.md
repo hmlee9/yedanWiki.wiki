@@ -551,6 +551,7 @@ GET /pricing/{id}
       },
       programs: [
         {
+          id: 1, //program id
           category: '药品',
           programName: '注射用头孢呋辛钠',
           productName: '雅基欣',
@@ -562,6 +563,7 @@ GET /pricing/{id}
           quantity: 3
         },
         {
+          id: 2, //program id
           category: '药品',
           programName: '注射用头孢呋辛钠',
           productName: '悦康',
