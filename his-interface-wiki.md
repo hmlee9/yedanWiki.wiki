@@ -92,7 +92,7 @@ num：住院号
 
 name: 病人名字拼音首字母或者汉字全称
 
-status: 病床使用状态 1 未使用；0  已使用; 2 已出院
+status: 病床使用状态 1 未使用；0  已使用;
 
 page: 页数
 
@@ -125,7 +125,7 @@ page: 页数
 ~~~~
 
 ### 已出院病人列表
-GET /hospitalized/out?deptId=1&num=12345&name=ljf&status&page=1
+GET /hospitalized/out?deptId=1&num=12345&name=ljf&page=1
 
 过滤params
 
