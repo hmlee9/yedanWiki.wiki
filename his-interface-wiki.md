@@ -124,6 +124,52 @@ page: 页数
      ]
 ~~~~
 
+### 已出院病人列表
+GET /hospitalized/out?deptId=1&num=12345&name=ljf&status&page=1
+
+过滤params
+
+deptId: 科室id
+
+num：住院号
+
+name: 病人名字拼音首字母或者汉字全称
+
+page: 页数
+
+**需要做分页处理，每次返回30个结果; 排序顺序：未使用的床位排在前面，然后按房间号、床位号排序**
+
+~~~~
+{
+    count: 120, //总数
+     list: [
+           {
+                 dept: '外科',
+                 room: '101房',
+                 bed: '1床',
+                 bedId: 1,
+                 date: '2017-03-20', //出院日期
+                 number: '1234', //住院号
+                 name: '病人姓名',
+                 sex: '男',
+                 hospitalizedId: 1, //住院记录id
+                 insuranceType: '社会保险'
+            },
+            {
+                 dept: '外科',
+                 room: '101房',
+                 bed: '2床',
+                 bedId: 2,
+                 date: '2017-03-18', //出院日期
+                 number: '1234', //住院号
+                 name: '病人姓名',
+                 sex: '男',
+                 hospitalizedId: 1, //住院记录id
+                 insuranceType: '社会保险'
+            }
+     ]
+~~~~
+
 ### 住院登记
 POST /hospitalized/
 
