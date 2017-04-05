@@ -36,6 +36,7 @@ noCal: 0/1; 值为1，则不用计算total、reimburse、toPay
       date: '2017-04-03',
       programs: [
        {
+         id: 1, //医嘱id
          category: "药品", 
          name:"醋酸奥曲肽注射液", 
          frequency: '每天两次', 
