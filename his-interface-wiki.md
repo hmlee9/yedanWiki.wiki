@@ -1,3 +1,88 @@
+### 处方套餐列表
+
+GET /sets
+
+~~~~
+[
+      {
+        id: 1,
+        name: '套餐1', 
+        programs: [
+          {
+            id:2, 
+            category: "药品", 
+            name:"醋酸奥曲肽注射液", 
+            frequency: '每天两次', 
+            dosage:"注射剂", 
+            spec:"1ml:0.1mg", 
+            unit:"盒", 
+            direction: '口服', 
+            amount: '每次2.3g', 
+            quantity:4
+          }
+       ]
+    }
+]      
+~~~~    
+### 新建处方套餐
+
+POST /sets
+
+~~~~
+
+      {
+        name: '套餐1', 
+        programs: [
+          {
+            id:2, 
+            category: "药品", 
+            name:"醋酸奥曲肽注射液", 
+            frequency: '每天两次', 
+            dosage:"注射剂", 
+            spec:"1ml:0.1mg", 
+            unit:"盒", 
+            direction: '口服', 
+            amount: '每次2.3g', 
+            quantity:4
+          }
+       ]
+    }
+     
+~~~~
+
+
+### 修改套餐
+
+POST /sets
+
+~~~~
+
+      {
+        id: 1,
+        name: '套餐1', 
+        programs: [
+          {
+            id:2, 
+            category: "药品", 
+            name:"醋酸奥曲肽注射液", 
+            frequency: '每天两次', 
+            dosage:"注射剂", 
+            spec:"1ml:0.1mg", 
+            unit:"盒", 
+            direction: '口服', 
+            amount: '每次2.3g', 
+            quantity:4
+          }
+       ]
+    }
+     
+~~~~
+
+### 删除套餐
+
+POST /sets/{id}/delete
+
+
 ### 登录
 
 系统给用户默认密码：123456
