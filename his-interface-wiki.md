@@ -1,3 +1,56 @@
+### 门诊退费
+
+POST /pricings/{id}/refund
+  
+### 住院退费
+
+POST /hospitalized/{id}/refund
+
+body
+~~~~
+[
+    date: '2017-04-15',
+    programId: 1,
+    quantity: 2
+]
+~~~~
+
+### 住院日清单
+
+GET /hospitalized/{id}/summary?from=&to=
+
+from:起始日期；若为空，则默认为入院日期
+
+to: 截止日期；若为空，则默认为出院日期
+
+{
+  total: 40.00,
+  reimburse: 10.00,
+  toPay: 30.00,
+  list: [
+   {
+      date: '2017-04-03',
+      programs: [
+       {
+         category: "药品", 
+         name:"醋酸奥曲肽注射液", 
+         frequency: '每天两次', 
+         dosage:"注射剂", 
+         spec:"1ml:0.1mg", 
+         unit:"盒", 
+         direction: '口服', 
+         amount: '每次2.3g', 
+         quantity:4,
+         price: 10.00
+       }
+      ]
+      total: 40.00
+   }
+  ]
+}
+
+
+
 ### 处方套餐列表
 
 GET /sets
@@ -23,7 +76,8 @@ GET /sets
        ]
     }
 ]      
-~~~~    
+~~~~   
+ 
 ### 新建处方套餐
 
 POST /sets
