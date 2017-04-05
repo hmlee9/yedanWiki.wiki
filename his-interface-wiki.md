@@ -9,19 +9,22 @@ POST /hospitalized/{id}/refund
 body
 ~~~~
 [
-    date: '2017-04-15',
-    programId: 1,
+  {
+    id: 1,
     quantity: 2
+  }
 ]
 ~~~~
 
 ### 住院日清单
 
-GET /hospitalized/{id}/summary?from=&to=
+GET /hospitalized/{id}/summary?from=&to=&noCal
 
 from:起始日期；若为空，则默认为入院日期
 
 to: 截止日期；若为空，则默认为出院日期
+
+noCal: 0/1; 值为1，则不用计算total、reimburse、toPay
 
 ~~~~
 {
