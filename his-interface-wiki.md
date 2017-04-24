@@ -434,10 +434,27 @@ id为住院记录id
              direction: '口服', //用法
              frequency: '每天一次', //使用频率
              amount: '2.5g' //每次用量,
-             datetime: '2017-03-23 13:40',
-             type: '临时医嘱' //  医嘱类型
+             datetime: '2017-03-23 13:40'
+             type: 1 // 1 临时医嘱（24小时内失效，即这条医嘱会在24小时候自动从后台删去）；2 长期医嘱（由护士手动来删除）
           }
-       ]
+     ],
+     merged: [
+        [
+          {
+             programName: '注射用头孢呋辛钠',
+             dosage: '粉针剂',
+             spec: '1.25g',
+             unit: '支',
+             price: '18.50',
+             quantity: 5,
+             direction: '口服', //用法
+             frequency: '每天一次', //使用频率
+             amount: '2.5g' //每次用量,
+             datetime: '2017-03-23 13:40',
+             type: 1 // 1 临时医嘱（24小时内失效，即这条医嘱会在24小时候自动从后台删去）；2 长期医嘱（由护士手动来删除）
+          }
+        ]
+     ]
 }
 ~~~~
 
@@ -473,8 +490,9 @@ POST /hospitalized/{id}/instructions
 
 id为住院记录id
 ~~~~
-[
-    {
+{
+   instructions: [
+      {
           programId: 1,
           category:"药品",
           quantity: 5,
@@ -482,8 +500,25 @@ id为住院记录id
           frequency: 1, //使用频率id
           amount: '2.5g' //每次用量,
           type: 1 // 1 临时医嘱（24小时内失效，即这条医嘱会在24小时候自动从后台删去）；2 长期医嘱（由护士手动来删除）
-    }
-]
+      }
+   ],
+   merged: [
+        [
+          {
+             programName: '注射用头孢呋辛钠',
+             dosage: '粉针剂',
+             spec: '1.25g',
+             unit: '支',
+             price: '18.50',
+             quantity: 5,
+             direction: '口服', //用法
+             frequency: '每天一次', //使用频率
+             amount: '2.5g' //每次用量,
+             datetime: '2017-03-23 13:40'
+          }
+        ]
+     ]
+}
 ~~~~ 
 
 ### 出院
