@@ -496,8 +496,8 @@ id为住院记录id
           programId: 1,
           category:"药品",
           quantity: 5,
-          direction: 1, //用法id
-          frequency: 1, //使用频率id
+          directionId: 1, //用法id
+          frequencyId: 1, //使用频率id
           amount: '2.5g' //每次用量,
           type: 1 // 1 临时医嘱（24小时内失效，即这条医嘱会在24小时候自动从后台删去）；2 长期医嘱（由护士手动来删除）
       }
@@ -505,16 +505,13 @@ id为住院记录id
    merged: [
         [
           {
-             programName: '注射用头孢呋辛钠',
-             dosage: '粉针剂',
-             spec: '1.25g',
-             unit: '支',
-             price: '18.50',
+             programId: 1,
+             category:"药品",
              quantity: 5,
-             direction: '口服', //用法
-             frequency: '每天一次', //使用频率
+             directionId: 1, //用法id
+             frequencyId: 1, //使用频率id
              amount: '2.5g' //每次用量,
-             datetime: '2017-03-23 13:40'
+             type: 1 // 1 临时医嘱（24小时内失效，即这条医嘱会在24小时候自动从后台删去）；2 长期医嘱（由护士手动来删除）
           }
         ]
      ]
