@@ -522,12 +522,25 @@ id为住院记录id
 
 POST /hospitalized/{id}/out
 
-出院后用户还是可以通过住院号搜到这条住院信息
 
-GET /hospitalized/beds?num=12345
+### 出院列表
 
-status改为2 已出院
+GET /hospitalized/out
 
+~~~~
+[
+  {
+        id: 1,
+        name: 'xxx',
+        dept: '内科',
+        inDate: '住院日期',
+        outDate: '出院日期',
+        room: '病房号',
+        bed: '病床号'
+  }
+]
+    
+~~~~
 
 ### 项目使用方法列表
 
